@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+catboost_info/
+.ipynb_checkpoints/
+search_box/

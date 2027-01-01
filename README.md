@@ -95,64 +95,6 @@ For matchups at different weights, the application applies a manually specified 
 | joblib | Loading saved model artifacts |
 | Requests & Beautiful Soup | Supporting fighter information and image retrieval |
 
-## Repository Structure
-
-```text
-ufc-matchup-simulator/
-├── .streamlit/             # Streamlit configuration
-├── artifacts/              # Trained model and fighter data artifacts
-├── custom_fighters/        # Custom fighter assets
-├── docs/                   # Project documentation and static assets
-├── search_box/             # Search component assets
-├── app.py                  # Streamlit application
-├── ufc_core.py             # Shared feature construction and prediction logic
-├── build_cache.py          # Fighter image-cache utility
-├── fighter_images_cache.json
-├── ufc_fights.csv          # Fight dataset
-├── requirements.txt        # Python dependencies
-└── README.md
-```
-
-## Run Locally
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/a7mad-69/ufc-matchup-simulator.git
-cd ufc-matchup-simulator
-```
-
-### 2. Create and activate a virtual environment (recommended)
-
-```bash
-python -m venv .venv
-```
-
-**Windows PowerShell**
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-**macOS / Linux**
-
-```bash
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Start the application
-
-```bash
-streamlit run app.py
-```
-
-Streamlit will provide a local URL in the terminal (usually `http://localhost:8501`).
 
 ## Data & Attribution
 
@@ -174,7 +116,5 @@ GitHub: [@a7mad-69](https://github.com/a7mad-69)
 ---
 
 <div align="center">
-
-If you find the project interesting, consider giving the repository a ⭐.
 
 </div>

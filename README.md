@@ -36,6 +36,18 @@ The screenshot below shows an example hypothetical matchup and the model’s est
 </div>
 
 ---
+## Machine Learning Notebook
+
+Explore the complete Data Science workflow, including:
+
+- Data preprocessing and exploratory analysis
+- Feature engineering
+- Machine learning experiments
+- Model evaluation and reliability analysis
+
+[View the Complete Machine Learning Notebook](notebooks/UFC_Matchup_Machine_Learning.ipynb)
+
+---
 
 ## Features
 

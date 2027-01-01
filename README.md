@@ -11,7 +11,7 @@
 
 **Choose two fighters. Explore the matchup. See the model's estimated probabilities.**
 
-[Launch App](https://ufc-matchup-simulator.streamlit.app/) · [Repository](https://github.com/a7mad-69/ufc-matchup-simulator)
+[Launch App](https://ufc-matchup-simulator.streamlit.app/) 
 
 </div>
 
